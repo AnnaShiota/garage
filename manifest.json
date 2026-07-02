@@ -1,0 +1,31 @@
+{
+  "name": "Gar\u0101\u017eas sist\u0113ma",
+  "short_name": "Gar\u0101\u017ea",
+  "description": "Gar\u0101\u017eas telpu un okup\u0101cijas pieteikumu p\u0113rvald\u012bba.",
+  "lang": "lv",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f3f8ff",
+  "theme_color": "#0d47ff",
+  "icons": [
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
